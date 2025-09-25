@@ -14,6 +14,8 @@ The dataset contains synthetic clickstream data simulating our E-Commerce operat
 - `page_view`: The page viewed by the user. hp for homepage, pdp for product detail page, cart for shopping cart, and checkout for payment page.
 - `event_name`: The name of the event (e.g., click, view, purchase)
 
+In the real world, the posterior probability of a feature_1_click event depends the prior probability of a feature_1_view event (You cannot click on something before you view it). However, for simplicity, in this synthetic dataset, you can treat all events as independent.
+
 ## Possible User Journey
 ```mermaid
 graph LR
